@@ -1,6 +1,8 @@
 Research reading group focused on quantum algorithms, systems, and theory.
 
-**PI:** Ramin Ayanzadeh
+**PI:** Ramin Ayanzadeh (ayanzadeh@colorado.edu)
+
+**Managed by:** Shipra Singh (shipra.singh@colorado.edu)
 
 ---
 
