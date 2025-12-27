@@ -12,7 +12,7 @@ Research reading group focused on quantum algorithms, systems, and theory.
 
 - **Format**: In-person with remote option when needed
 
-- **Location**: TBD
+- **Location**: ECCR 1B05C, Systems Lab
 
 - **Remote link**: <insert zoom/teams meeting link>
 
