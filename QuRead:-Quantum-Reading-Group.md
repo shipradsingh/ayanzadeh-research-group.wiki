@@ -1,4 +1,4 @@
-## Reading Group
+# Overview
 
 Research reading group focused on quantum algorithms, systems, and theory.
 
